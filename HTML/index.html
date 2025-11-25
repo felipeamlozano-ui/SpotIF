@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>SpotIF - Seu Portal de Musica</title>
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+	<link rel="stylesheet" type="text/css" href="../CSS/estilo.css">
+</head>
+<body>
+	<header>
+		<nav class="navbar navbar-expand-md navbar-light navbar-transparente">
+			<div class="container">
+				<a href="index.html" class="navbar-brand">
+					<img src="../imagens/spotify.svg" width="142">
+				</a>
+				<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav-principal" aria-controls="nav-principal" aria-expanded="false">
+					<span class="navbar-toggler-icon"></span>
+				</button>
+				<div class="collapse navbar-collapse" id="nav-principal">
+					<ul class="navbar-nav ms-auto">
+						<li class="nav-item"><a href="lançamentos.html" class="nav-link">Lançamentos</a></li>
+						<li class="nav-item"><a href="#" class="nav-link">Artistas</a></li>
+						<li class="nav-item divisor"></li>
+						<li class="nav-item"><a href="#" class="nav-link" data-bs-toggle="modal" data-bs-target="#modalCadastro">Inscrever-se</a></li>
+
+						<li class="nav-item dropdown">
+							<a href="#" class="nav-link dropdown-toggle" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Mais</a>
+							<ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+								<li><a class="dropdown-item" href="#">Pop</a></li>
+								<li><a class="dropdown-item" href="#">Rock</a></li>
+								<li><a class="dropdown-item" href="#">Metal</a></li>
+								<li><hr class="dropdown-divider"></li>
+								<li><a class="dropdown-item" href="#">Sertanejo</a></li>
+							</ul>
+						</li>
+						<li class="nav-item">
+							<form class="d-flex ms-3">
+								<input class="form-control me-2" type="search" name="search" placeholder="Buscar">
+								<button class="btn btn-outline-success" type="submit">Buscar</button>
+							</form>
+						</li>
+					</ul>
+				</div>
+			</div>
+		</nav>
+	</header>
+	<div class="modal fade" id="modalCadastro" tabindex="-1">
+		<div class="modal-dialog">
+			<div class="modal-content bg-dark text-white">
+				<div class="modal-header">
+					<h5 class="modal-title">Cadastro</h5>
+					<button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+				</div>
+				<div class="modal-body">
+					<form>
+						<label>Nome Completo:</label>
+						<input type="text" class="form-control" placeholder="Digite seu nome">
+						<label>E-mail:</label>
+						<input type="email" class="form-control form-control-sm" placeholder="Digite seu e-mail">
+						<label>Confirmar E-mail:</label>
+						<input type="email" class="form-control form-control-lg" placeholder="Confirme e-mail">
+						<label>Senha:</label>
+						<input type="password" class="form-control" aria-describedby="passwordHelp">
+						<span id="passwordHelp" class="form-text text-white">
+							Deve ter 8 a 20 caracteres;
+						</span>
+						<label>Nome Completo:</label>
+						<input type="text" class="form-control" placeholder="Digite seu nome">
+						<label>Nome Completo:</label>
+						<input type="text" class="form-control" placeholder="Digite seu nome">
+					</form>
+				</div>
+			</div>
+		</div>		
+	</div>
+	<main>
+		<section id="servicos" class="caixa">
+		<div class="container">
+			<div class="row">
+				<div class="col-6">
+					<div class="row">
+						<div class="col-md-6">
+							<img src="../imagens/img1.jpg" class="img-fluid">
+						</div>
+						<div class="col-md-6">
+							<img src="../imagens/img2.jpg" class="img-fluid">
+						</div>
+
+					</div>
+					<div class="row">
+						<div class="col-md-6">
+							<img src="../imagens/img3.jpg" class="img-fluid">
+						</div>
+						<div class="col-md-6">
+							<img src="../imagens/img4.jpg" class="img-fluid">
+						</div>
+
+					</div>
+				</div>
+				<div class="col-6">
+					<h2>O que o SpotIF tem?</h2>
+
+					<h3>Músicas</h3>
+					<p>O SpotIF tem milhões de músicas. Escute seus sons favoritos, descubra novas músicas e reúna seu favoritos em um só lugar.</p>
+
+					<h3>Playlists</h3>
+					<p>No SpotIF você encontra uma playlist para cada momento. Todas feitas por fanáticos e especialistas da música.</p>
+
+					<h3>Novos lançamentos</h3>
+					<p>Escute os novos lançamentos de singles e álbuns da semana e veja o que está bombando no Top 50</p>
+				</div>
+			</div>
+		</div>
+		</section>
+	</main>
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>

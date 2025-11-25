@@ -1,0 +1,32 @@
+body{
+	background: url(../imagens/capa.png),
+				url(../imagens/ruido.png);
+}
+
+.caixa{
+	padding-top: 20px;
+	padding-bottom: 20px;
+}
+
+#servicos{
+	background: white;
+}
+
+nav.navbar-transparente{
+	padding: 15px 0px;
+	background: rgba(0, 0, 0, 0.6);
+}
+
+.navbar-light .navbar-nav .nav-link{
+	color: white;
+}
+
+.navbar-light .navbar-nav .nav-link:hover{
+	color: #9bf0e1;
+}
+
+.divisor{
+	width: 1px;
+	background: white;
+	margin: 12px 15px;
+}
